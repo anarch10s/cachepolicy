@@ -1,0 +1,6 @@
+route,sensitivity,cache_control
+/api/account,private,"public, max-age=600"
+/api/billing,private,
+/api/settings,private,"private, max-age=60"
+/api/export,private,no-store
+/assets/app.css,public,"public, max-age=86400"
